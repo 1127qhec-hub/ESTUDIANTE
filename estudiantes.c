@@ -22,8 +22,26 @@ int main(void)
    printf("edad: %d\n",estudiante1.edad);
    printf("promedio: %f\n",estudiante1.promedio);
 
-   return 0;
+   struct Estudiante estudiante2;
+   strcpy(estudiante2.nombre, "samuel lopez");
+   estudiante2.edad =20;
+   estudiante2.promedio =9.2;
 
+   printf("nombre: %s\n",estudiante2.nombre);
+   printf("edad: %d\n",estudiante2.edad);
+   printf("promedio: %f\n",estudiante2.promedio);
+
+   struct Estudiante estudiante3;
+   strcpy(estudiante3.nombre, "fernanda martinez");
+   estudiante3.edad =22;
+   estudiante3.promedio =7.5;
+
+   printf("nombre: %s\n",estudiante3.nombre);
+   printf("edad: %d\n",estudiante3.edad);
+   printf("promedio: %f\n",estudiante3.promedio);
+
+
+   return 0;
    
    
 
